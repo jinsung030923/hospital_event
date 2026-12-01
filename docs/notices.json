@@ -1,12 +1,12 @@
 {
- "updated_at": "2026-11-30T11:43+09:00",
+ "updated_at": "2026-12-01T18:56+09:00",
  "sources": {
   "amc": {
    "name": "서울아산병원",
    "url": "https://edtr.amc.seoul.kr/education/service/notice/list.do",
    "ok": true,
    "count": 1,
-   "checked_at": "2026-11-30T11:43+09:00",
+   "checked_at": "2026-12-01T18:56+09:00",
    "error": ""
   },
   "snuh": {
@@ -14,15 +14,15 @@
    "url": "https://www.snuh.org/about/news/recruit/recruList.do",
    "ok": true,
    "count": 17,
-   "checked_at": "2026-11-30T11:43+09:00",
+   "checked_at": "2026-12-01T18:56+09:00",
    "error": ""
   },
   "smc": {
    "name": "삼성서울병원",
    "url": "https://www.samsunghospital.com/home/recruit/recruitInfo/recruitNotice.do",
    "ok": true,
-   "count": 2,
-   "checked_at": "2026-11-30T11:43+09:00",
+   "count": 1,
+   "checked_at": "2026-12-01T18:56+09:00",
    "error": ""
   },
   "kuh": {
@@ -30,7 +30,7 @@
    "url": "https://www.kuh.ac.kr/m/recruit/docApply/noticeList.do",
    "ok": true,
    "count": 5,
-   "checked_at": "2026-11-30T11:43+09:00",
+   "checked_at": "2026-12-01T18:56+09:00",
    "error": ""
   },
   "eumc": {
@@ -38,7 +38,7 @@
    "url": "https://www.eumc.ac.kr/intro/recrut/list.do",
    "ok": true,
    "count": 6,
-   "checked_at": "2026-11-30T11:43+09:00",
+   "checked_at": "2026-12-01T18:56+09:00",
    "error": ""
   },
   "paik": {
@@ -46,7 +46,7 @@
    "url": "https://www.paik.ac.kr/recruit/user/job/list.do",
    "ok": true,
    "count": 5,
-   "checked_at": "2026-11-30T11:43+09:00",
+   "checked_at": "2026-12-01T18:56+09:00",
    "error": ""
   }
  },
@@ -130,6 +130,16 @@
    "posted": "2026-12-02",
    "reg_start": "2026-12-02",
    "reg_end": "2026-12-04"
+  },
+  {
+   "id": "kuh-n136",
+   "hospital": "kuh",
+   "category": "subintern",
+   "title": "2027년도 건국대학교병원 동계 서브인턴 모집 공고",
+   "url": "https://www.kuh.ac.kr/recruit/docApply/noticeView.do?anc_seq=136",
+   "posted": "2026-12-01",
+   "reg_start": "2026-12-01",
+   "reg_end": "2026-12-11"
   },
   {
    "id": "smc-n2026EB0006",
@@ -245,11 +255,11 @@
    "id": "kuh-n132",
    "hospital": "kuh",
    "category": "residency",
-   "title": "2027년도 건국대학교병원 임상의사 및 임상강사(Fellow) 초빙 공고",
+   "title": "[연장] 2027년도 건국대학교병원 임상의사 및 임상강사(Fellow) 초빙 공고",
    "url": "https://www.kuh.ac.kr/recruit/docApply/noticeView.do?anc_seq=132",
    "posted": "2026-10-19",
    "reg_start": "2026-10-19",
-   "reg_end": "2026-11-30"
+   "reg_end": "2026-12-31"
   },
   {
    "id": "smc-n2026D0039",
