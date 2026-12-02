@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-01T18:56+09:00",
+ "updated_at": "2026-12-03T01:48+09:00",
  "hospitals": {
   "smc": {
    "name": "삼성서울병원",
@@ -26,53 +26,35 @@
   "smc": {
    "ok": true,
    "count": 30,
-   "checked_at": "2026-12-01T18:56+09:00",
+   "checked_at": "2026-12-03T01:48+09:00",
    "error": ""
   },
   "amc": {
    "ok": true,
    "count": 20,
-   "checked_at": "2026-12-01T18:56+09:00",
+   "checked_at": "2026-12-03T01:48+09:00",
    "error": ""
   },
   "hyumc": {
    "ok": true,
    "count": 18,
-   "checked_at": "2026-12-01T18:56+09:00",
+   "checked_at": "2026-12-03T01:48+09:00",
    "error": ""
   },
   "eulji": {
    "ok": true,
    "count": 7,
-   "checked_at": "2026-12-01T18:56+09:00",
+   "checked_at": "2026-12-03T01:48+09:00",
    "error": ""
   },
   "ajou": {
    "ok": true,
    "count": 12,
-   "checked_at": "2026-12-01T18:56+09:00",
+   "checked_at": "2026-12-03T01:48+09:00",
    "error": ""
   }
  },
  "events": [
-  {
-   "id": "ajou-71781",
-   "hospital": "ajou",
-   "title": "2026 Ajou–Hebei International Collaborative Seminar 일시 :",
-   "start_date": "2026-06-04",
-   "end_date": "2026-06-04",
-   "start_time": "13:40",
-   "end_time": "17:00",
-   "location": "Basement Level 1, Ajou Hall, Main Building, Ajou University ",
-   "organizer": "외과학교실",
-   "url": "https://hosp.ajoumc.or.kr/board/commBoardHLectureView.do?no=71781",
-   "reg_start": "",
-   "reg_end": "",
-   "kind": "학술",
-   "depts": [
-    "외과"
-   ]
-  },
   {
    "id": "smc-23219",
    "hospital": "smc",
@@ -1579,7 +1561,7 @@
    "start_date": "2026-12-02",
    "end_date": "2026-12-02",
    "start_time": "13:00",
-   "end_time": "17:10",
+   "end_time": "17:30",
    "location": "",
    "organizer": "유방외과",
    "url": "https://www.amc.seoul.kr/asan/academy/event/eventList.do",
@@ -1693,6 +1675,24 @@
    "url": "https://www.samsunghospital.com/home/info/scienceView.do?seq=23243",
    "reg_start": "2026-10-23",
    "reg_end": "2026-12-01",
+   "kind": "학술",
+   "depts": [
+    "산부인과"
+   ]
+  },
+  {
+   "id": "amc-1645",
+   "hospital": "amc",
+   "title": "2026 서울아산병원 산부인과 연수강좌",
+   "start_date": "2026-12-06",
+   "end_date": "2026-12-06",
+   "start_time": "13:30",
+   "end_time": "17:35",
+   "location": "동관 대강당",
+   "organizer": "산부인과",
+   "url": "https://www.amc.seoul.kr/asan/academy/event/eventDetail.do?eventId=1645",
+   "reg_start": "2026-11-04",
+   "reg_end": "2026-12-02",
    "kind": "학술",
    "depts": [
     "산부인과"
