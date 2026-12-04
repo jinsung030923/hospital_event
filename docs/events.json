@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-04T05:59+09:00",
+ "updated_at": "2026-12-04T19:40+09:00",
  "hospitals": {
   "smc": {
    "name": "삼성서울병원",
@@ -26,31 +26,31 @@
   "smc": {
    "ok": true,
    "count": 30,
-   "checked_at": "2026-12-04T05:59+09:00",
+   "checked_at": "2026-12-04T19:40+09:00",
    "error": ""
   },
   "amc": {
    "ok": true,
    "count": 20,
-   "checked_at": "2026-12-04T05:59+09:00",
+   "checked_at": "2026-12-04T19:40+09:00",
    "error": ""
   },
   "hyumc": {
    "ok": true,
    "count": 18,
-   "checked_at": "2026-12-04T05:59+09:00",
+   "checked_at": "2026-12-04T19:40+09:00",
    "error": ""
   },
   "eulji": {
    "ok": true,
    "count": 7,
-   "checked_at": "2026-12-04T05:59+09:00",
+   "checked_at": "2026-12-04T19:40+09:00",
    "error": ""
   },
   "ajou": {
    "ok": true,
    "count": 12,
-   "checked_at": "2026-12-04T05:59+09:00",
+   "checked_at": "2026-12-04T19:40+09:00",
    "error": ""
   }
  },
@@ -1591,6 +1591,24 @@
    ]
   },
   {
+   "id": "amc-x3eaeb609",
+   "hospital": "amc",
+   "title": "서울아산병원 소아청소년과 조혈모세포이식과 면역세포치료 심포지엄",
+   "start_date": "2026-12-04",
+   "end_date": "2026-12-04",
+   "start_time": "12:30",
+   "end_time": "17:40",
+   "location": "",
+   "organizer": "소아청소년병원",
+   "url": "https://www.amc.seoul.kr/asan/academy/event/eventList.do",
+   "reg_start": "",
+   "reg_end": "",
+   "kind": "학술",
+   "depts": [
+    "소아청소년과"
+   ]
+  },
+  {
    "id": "amc-1614",
    "hospital": "amc",
    "title": "제26차 외과병리 연수교육",
@@ -1624,6 +1642,24 @@
    "kind": "학술",
    "depts": [
     "병리과"
+   ]
+  },
+  {
+   "id": "amc-1628",
+   "hospital": "amc",
+   "title": "제3회 서울아산병원 로봇수술마취연구 심포지엄",
+   "start_date": "2026-12-05",
+   "end_date": "2026-12-05",
+   "start_time": "09:30",
+   "end_time": "13:10",
+   "location": "제2세미나실",
+   "organizer": "마취통증의학과",
+   "url": "https://www.amc.seoul.kr/asan/academy/event/eventDetail.do?eventId=1628",
+   "reg_start": "2026-11-01",
+   "reg_end": "2026-12-04",
+   "kind": "학술",
+   "depts": [
+    "마취통증의학과"
    ]
   },
   {
@@ -1732,6 +1768,25 @@
    "kind": "학술",
    "depts": [
     "신경과"
+   ]
+  },
+  {
+   "id": "amc-1647",
+   "hospital": "amc",
+   "title": "서울아산병원 소아소화기학 워크숍 3차",
+   "start_date": "2026-12-12",
+   "end_date": "2026-12-13",
+   "start_time": "",
+   "end_time": "",
+   "location": "서울아산병원 교육연구관 지하1층 창의룸(주차지원 없음)",
+   "organizer": "소아소화기영양과",
+   "url": "https://www.amc.seoul.kr/asan/academy/event/eventDetail.do?eventId=1647",
+   "reg_start": "2026-11-10",
+   "reg_end": "2026-12-04",
+   "kind": "학술",
+   "depts": [
+    "소아청소년과",
+    "내과"
    ]
   },
   {
