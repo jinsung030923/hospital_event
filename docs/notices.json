@@ -1,28 +1,28 @@
 {
- "updated_at": "2026-12-04T19:40+09:00",
+ "updated_at": "2026-12-05T11:55+09:00",
  "sources": {
   "amc": {
    "name": "서울아산병원",
    "url": "https://edtr.amc.seoul.kr/education/service/notice/list.do",
    "ok": true,
    "count": 1,
-   "checked_at": "2026-12-04T19:40+09:00",
+   "checked_at": "2026-12-05T11:55+09:00",
    "error": ""
   },
   "snuh": {
    "name": "서울대학교병원",
    "url": "https://www.snuh.org/about/news/recruit/recruList.do",
-   "ok": true,
+   "ok": false,
    "count": 17,
    "checked_at": "2026-12-04T19:40+09:00",
-   "error": ""
+   "error": "요청 실패: https://www.snuh.org/about/news/recruit/recruList.do (HTTPSConnectionPool(host='www.snuh.org', port=443): Max retries exceeded with url: /about/news/recruit/recruList.do?searchKey=&searchWord=%EC%84%9C%EB%B8%8C%EC%9D%B8%ED%84%B4 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.snuh.o"
   },
   "smc": {
    "name": "삼성서울병원",
    "url": "https://www.samsunghospital.com/home/recruit/recruitInfo/recruitNotice.do",
    "ok": true,
    "count": 1,
-   "checked_at": "2026-12-04T19:40+09:00",
+   "checked_at": "2026-12-05T11:55+09:00",
    "error": ""
   },
   "kuh": {
@@ -30,15 +30,15 @@
    "url": "https://www.kuh.ac.kr/m/recruit/docApply/noticeList.do",
    "ok": true,
    "count": 4,
-   "checked_at": "2026-12-04T19:40+09:00",
+   "checked_at": "2026-12-05T11:55+09:00",
    "error": ""
   },
   "eumc": {
    "name": "이화의료원(목동·서울)",
    "url": "https://www.eumc.ac.kr/intro/recrut/list.do",
    "ok": true,
-   "count": 3,
-   "checked_at": "2026-12-04T19:40+09:00",
+   "count": 4,
+   "checked_at": "2026-12-05T11:55+09:00",
    "error": ""
   },
   "paik": {
@@ -46,7 +46,7 @@
    "url": "https://www.paik.ac.kr/recruit/user/job/list.do",
    "ok": true,
    "count": 5,
-   "checked_at": "2026-12-04T19:40+09:00",
+   "checked_at": "2026-12-05T11:55+09:00",
    "error": ""
   }
  },
