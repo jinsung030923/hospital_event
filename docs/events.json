@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-08T16:07+09:00",
+ "updated_at": "2026-12-09T14:48+09:00",
  "hospitals": {
   "smc": {
    "name": "삼성서울병원",
@@ -26,53 +26,35 @@
   "smc": {
    "ok": true,
    "count": 30,
-   "checked_at": "2026-12-08T16:07+09:00",
+   "checked_at": "2026-12-09T14:48+09:00",
    "error": ""
   },
   "amc": {
    "ok": true,
    "count": 20,
-   "checked_at": "2026-12-08T16:07+09:00",
+   "checked_at": "2026-12-09T14:48+09:00",
    "error": ""
   },
   "hyumc": {
    "ok": true,
    "count": 18,
-   "checked_at": "2026-12-08T16:07+09:00",
+   "checked_at": "2026-12-09T14:48+09:00",
    "error": ""
   },
   "eulji": {
    "ok": true,
    "count": 7,
-   "checked_at": "2026-12-08T16:07+09:00",
+   "checked_at": "2026-12-09T14:48+09:00",
    "error": ""
   },
   "ajou": {
    "ok": true,
    "count": 12,
-   "checked_at": "2026-12-08T16:07+09:00",
+   "checked_at": "2026-12-09T14:48+09:00",
    "error": ""
   }
  },
  "events": [
-  {
-   "id": "smc-23219",
-   "hospital": "smc",
-   "title": "[2026 SPC Webinar 06] 1분이 생명을 바꾼다 : 위장관 출혈과 지혈술",
-   "start_date": "2026-06-11",
-   "end_date": "2026-06-11",
-   "start_time": "13:00",
-   "end_time": "13:50",
-   "location": "온라인",
-   "organizer": "",
-   "url": "https://www.samsunghospital.com/home/info/scienceView.do?seq=23219",
-   "reg_start": "2026-05-27",
-   "reg_end": "2026-06-11",
-   "kind": "학술",
-   "depts": [
-    "기타"
-   ]
-  },
   {
    "id": "smc-23217",
    "hospital": "smc",
