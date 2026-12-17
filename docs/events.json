@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-16T18:30+09:00",
+ "updated_at": "2026-12-17T10:47+09:00",
  "hospitals": {
   "smc": {
    "name": "삼성서울병원",
@@ -26,71 +26,35 @@
   "smc": {
    "ok": true,
    "count": 30,
-   "checked_at": "2026-12-16T18:30+09:00",
+   "checked_at": "2026-12-17T10:47+09:00",
    "error": ""
   },
   "amc": {
    "ok": true,
    "count": 20,
-   "checked_at": "2026-12-16T18:30+09:00",
+   "checked_at": "2026-12-17T10:47+09:00",
    "error": ""
   },
   "hyumc": {
    "ok": true,
    "count": 18,
-   "checked_at": "2026-12-16T18:30+09:00",
+   "checked_at": "2026-12-17T10:47+09:00",
    "error": ""
   },
   "eulji": {
    "ok": true,
    "count": 7,
-   "checked_at": "2026-12-16T18:30+09:00",
+   "checked_at": "2026-12-17T10:47+09:00",
    "error": ""
   },
   "ajou": {
    "ok": true,
    "count": 12,
-   "checked_at": "2026-12-16T18:30+09:00",
+   "checked_at": "2026-12-17T10:47+09:00",
    "error": ""
   }
  },
  "events": [
-  {
-   "id": "smc-23217",
-   "hospital": "smc",
-   "title": "[SMC 병리과 심포지엄] Spatial transcriptomics/proteomics and Digital pathology: updates and to do",
-   "start_date": "2026-06-19",
-   "end_date": "2026-06-19",
-   "start_time": "11:30",
-   "end_time": "16:20",
-   "location": "삼성서울병원 본관 B1 대강당",
-   "organizer": "",
-   "url": "https://www.samsunghospital.com/home/info/scienceView.do?seq=23217",
-   "reg_start": "2026-05-21",
-   "reg_end": "2026-06-19",
-   "kind": "학술",
-   "depts": [
-    "병리과"
-   ]
-  },
-  {
-   "id": "smc-23210",
-   "hospital": "smc",
-   "title": "2026년 제5회 SMC 폐고혈압 심포지엄",
-   "start_date": "2026-06-19",
-   "end_date": "2026-06-19",
-   "start_time": "18:00",
-   "end_time": "21:20",
-   "location": "삼성서울병원 일원캠퍼스 B동 9층 히포크라테스홀",
-   "organizer": "",
-   "url": "https://www.samsunghospital.com/home/info/scienceView.do?seq=23210",
-   "reg_start": "2026-04-08",
-   "reg_end": "2026-06-12",
-   "kind": "학술",
-   "depts": [
-    "내과"
-   ]
-  },
   {
    "id": "hyumc-416",
    "hospital": "hyumc",
