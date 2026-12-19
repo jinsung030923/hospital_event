@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-18T09:37+09:00",
+ "updated_at": "2026-12-19T09:31+09:00",
  "hospitals": {
   "smc": {
    "name": "삼성서울병원",
@@ -26,53 +26,35 @@
   "smc": {
    "ok": true,
    "count": 30,
-   "checked_at": "2026-12-18T09:37+09:00",
+   "checked_at": "2026-12-19T09:31+09:00",
    "error": ""
   },
   "amc": {
    "ok": true,
    "count": 20,
-   "checked_at": "2026-12-18T09:37+09:00",
+   "checked_at": "2026-12-19T09:31+09:00",
    "error": ""
   },
   "hyumc": {
    "ok": true,
    "count": 18,
-   "checked_at": "2026-12-18T09:37+09:00",
+   "checked_at": "2026-12-19T09:31+09:00",
    "error": ""
   },
   "eulji": {
    "ok": true,
    "count": 7,
-   "checked_at": "2026-12-18T09:37+09:00",
+   "checked_at": "2026-12-19T09:31+09:00",
    "error": ""
   },
   "ajou": {
    "ok": true,
    "count": 12,
-   "checked_at": "2026-12-18T09:37+09:00",
+   "checked_at": "2026-12-19T09:31+09:00",
    "error": ""
   }
  },
  "events": [
-  {
-   "id": "hyumc-416",
-   "hospital": "hyumc",
-   "title": "2026년 한양의대 산부인과학교실 제31차 개원의를 위한 연수강좌",
-   "start_date": "2026-06-21",
-   "end_date": "2026-06-21",
-   "start_time": "09:00",
-   "end_time": "16:40",
-   "location": "서울특별시 성동구 왕십리로 222-1 한양대학교병원 본관 3층 HY이음홀",
-   "organizer": "한양대학교",
-   "url": "https://seoul.hyumc.com/hyumc/board/seminarBoardView.do?no=416",
-   "reg_start": "",
-   "reg_end": "",
-   "kind": "학술",
-   "depts": [
-    "산부인과"
-   ]
-  },
   {
    "id": "smc-23215",
    "hospital": "smc",
