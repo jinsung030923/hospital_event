@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-20T08:53+09:00",
+ "updated_at": "2026-12-21T09:24+09:00",
  "hospitals": {
   "smc": {
    "name": "삼성서울병원",
@@ -26,31 +26,31 @@
   "smc": {
    "ok": true,
    "count": 30,
-   "checked_at": "2026-12-20T08:53+09:00",
+   "checked_at": "2026-12-21T09:24+09:00",
    "error": ""
   },
   "amc": {
    "ok": true,
    "count": 20,
-   "checked_at": "2026-12-20T08:53+09:00",
+   "checked_at": "2026-12-21T09:24+09:00",
    "error": ""
   },
   "hyumc": {
    "ok": true,
    "count": 18,
-   "checked_at": "2026-12-20T08:53+09:00",
+   "checked_at": "2026-12-21T09:24+09:00",
    "error": ""
   },
   "eulji": {
    "ok": true,
    "count": 7,
-   "checked_at": "2026-12-20T08:53+09:00",
+   "checked_at": "2026-12-21T09:24+09:00",
    "error": ""
   },
   "ajou": {
    "ok": true,
    "count": 12,
-   "checked_at": "2026-12-20T08:53+09:00",
+   "checked_at": "2026-12-21T09:24+09:00",
    "error": ""
   }
  },
@@ -2035,7 +2035,7 @@
    "end_date": "2027-01-24",
    "start_time": "09:30",
    "end_time": "15:30",
-   "location": "삼성서울병원 본관B1 대강당 신청대기",
+   "location": "삼성서울병원 본관B1 대강당",
    "organizer": "",
    "url": "https://www.samsunghospital.com/home/info/scienceView.do?seq=23246",
    "reg_start": "2026-12-21",
