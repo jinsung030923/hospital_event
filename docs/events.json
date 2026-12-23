@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-22T11:41+09:00",
+ "updated_at": "2026-12-23T10:25+09:00",
  "hospitals": {
   "smc": {
    "name": "삼성서울병원",
@@ -26,31 +26,31 @@
   "smc": {
    "ok": true,
    "count": 30,
-   "checked_at": "2026-12-22T11:41+09:00",
+   "checked_at": "2026-12-23T10:25+09:00",
    "error": ""
   },
   "amc": {
    "ok": true,
    "count": 20,
-   "checked_at": "2026-12-22T11:41+09:00",
+   "checked_at": "2026-12-23T10:25+09:00",
    "error": ""
   },
   "hyumc": {
    "ok": true,
    "count": 18,
-   "checked_at": "2026-12-22T11:41+09:00",
+   "checked_at": "2026-12-23T10:25+09:00",
    "error": ""
   },
   "eulji": {
    "ok": true,
-   "count": 7,
-   "checked_at": "2026-12-22T11:41+09:00",
+   "count": 8,
+   "checked_at": "2026-12-23T10:25+09:00",
    "error": ""
   },
   "ajou": {
    "ok": true,
    "count": 12,
-   "checked_at": "2026-12-22T11:41+09:00",
+   "checked_at": "2026-12-23T10:25+09:00",
    "error": ""
   }
  },
@@ -2061,6 +2061,25 @@
    "kind": "학술",
    "depts": [
     "기타"
+   ]
+  },
+  {
+   "id": "eulji-21200",
+   "hospital": "eulji",
+   "title": "2027년 대한정형통증의학회 제 13회 정형외과 개원의 연수강좌",
+   "start_date": "2027-02-14",
+   "end_date": "2027-02-14",
+   "start_time": "08:50",
+   "end_time": "12:25",
+   "location": "",
+   "organizer": "",
+   "url": "https://refer.eulji.or.kr/news/news_pg02_02.jsp?board_code=BOARD_126&board_sequence=21200",
+   "reg_start": "",
+   "reg_end": "",
+   "kind": "학술",
+   "depts": [
+    "정형외과",
+    "마취통증의학과"
    ]
   },
   {
