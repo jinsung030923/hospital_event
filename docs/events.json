@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-29T12:42+09:00",
+ "updated_at": "2026-12-30T10:52+09:00",
  "hospitals": {
   "smc": {
    "name": "삼성서울병원",
@@ -26,53 +26,35 @@
   "smc": {
    "ok": true,
    "count": 30,
-   "checked_at": "2026-12-29T12:42+09:00",
+   "checked_at": "2026-12-30T10:52+09:00",
    "error": ""
   },
   "amc": {
    "ok": true,
    "count": 20,
-   "checked_at": "2026-12-29T12:42+09:00",
+   "checked_at": "2026-12-30T10:52+09:00",
    "error": ""
   },
   "hyumc": {
    "ok": true,
    "count": 18,
-   "checked_at": "2026-12-29T12:42+09:00",
+   "checked_at": "2026-12-30T10:52+09:00",
    "error": ""
   },
   "eulji": {
-   "ok": false,
+   "ok": true,
    "count": 7,
-   "checked_at": "2026-12-28T10:07+09:00",
-   "error": "요청 실패: https://refer.eulji.or.kr/news/news_pg02_01.jsp (HTTPSConnectionPool(host='refer.eulji.or.kr', port=443): Max retries exceeded with url: /news/news_pg02_01.jsp?board_code=BOARD_126&str_page=1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='refer.eulji.or.kr', port=443) at 0x7fac46068b00"
+   "checked_at": "2026-12-30T10:52+09:00",
+   "error": ""
   },
   "ajou": {
    "ok": true,
    "count": 12,
-   "checked_at": "2026-12-29T12:42+09:00",
+   "checked_at": "2026-12-30T10:52+09:00",
    "error": ""
   }
  },
  "events": [
-  {
-   "id": "hyumc-417",
-   "hospital": "hyumc",
-   "title": "2026년 서울 동부 지역의약품안전센터 합동 심포지엄",
-   "start_date": "2026-07-02",
-   "end_date": "2026-07-02",
-   "start_time": "17:30",
-   "end_time": "19:35",
-   "location": "온라인 HMP 세미나",
-   "organizer": "",
-   "url": "https://seoul.hyumc.com/hyumc/board/seminarBoardView.do?no=417",
-   "reg_start": "",
-   "reg_end": "",
-   "kind": "학술",
-   "depts": [
-    "기타"
-   ]
-  },
   {
    "id": "smc-23216",
    "hospital": "smc",
